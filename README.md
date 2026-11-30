@@ -22,9 +22,7 @@ El comando permite iniciar sesión y elegir tu cuenta/proyecto.
 
 ## Dirección de la web
 
-Activá las System Environment Variables de Vercel para que los enlaces canonical y Open Graph usen el dominio del proyecto. Si tenés un dominio propio, podés agregar SITE_URL con la dirección completa (por ejemplo, https://tudominio.com) y volver a desplegar.
-
-La dirección original de ChatGPT permanece en los archivos fuente hasta que el build la adapta al nuevo dominio. Las páginas, imágenes, estilos, animaciones y contactos funcionan con rutas locales.
+La URL canónica de producción es https://dj.juanfraruiz.com. Si cambia el dominio, actualizá las etiquetas canonical y Open Graph de ambas páginas, el perfil estructurado de la portada y las URLs de dist/robots.txt y dist/sitemap.xml.
 
 ## Editar
 
